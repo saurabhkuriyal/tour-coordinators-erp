@@ -1,0 +1,35 @@
+{
+  "trips": [
+    {
+      "id": "t1",
+      "tripName": "Manali Trip",
+      "status": "ongoing",
+      "startDate": "2026-05-01",
+      "endDate": "2026-05-03",
+      "coordinators": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "id": "t2",
+      "tripName": "Goa Trip",
+      "status": "upcoming",
+      "startDate": "2026-05-05",
+      "endDate": "2026-05-07",
+      "coordinators": [
+        "c1"
+      ]
+    },
+    {
+      "id": "t3",
+      "tripName": "Shimla Trip",
+      "status": "upcoming",
+      "startDate": "2026-05-04",
+      "endDate": "2026-05-05",
+      "coordinators": [
+        "c3"
+      ]
+    }
+  ]
+}
